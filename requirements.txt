@@ -1,0 +1,18 @@
+# Stock Predictor Requirements
+# Python 3.8+
+
+# Data fetching
+yfinance>=0.2.32
+
+# Data processing
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Natural Language Processing for sentiment analysis
+textblob>=0.17.1
+
+# Optional: For downloading TextBlob corpora
+# Run: python -m textblob.download_corpora
+
+# Utility
+python-dateutil>=2.8.2
